@@ -1,0 +1,116 @@
+LuxParty Website - Complete File Structure
+==========================================
+
+Your website folder should look like this:
+
+luxparty-website/
+│
+├── index.html              ← Main HTML file
+├── styles.css              ← All CSS styles
+├── script.js               ← All JavaScript code
+│
+├── assets/                 ← Create this folder for all images
+│   │
+│   ├── hero/              ← Hero section slider images
+│   │   ├── hero-1.jpg
+│   │   ├── hero-2.jpg
+│   │   ├── hero-3.jpg
+│   │   └── hero-4.jpg
+│   │
+│   ├── gallery/           ← Gallery section images
+│   │   ├── gallery-1.jpg
+│   │   ├── gallery-2.jpg
+│   │   ├── gallery-3.jpg
+│   │   ├── gallery-4.jpg
+│   │   ├── gallery-5.jpg
+│   │   └── gallery-6.jpg
+│   │
+│   └── payment/           ← Cryptocurrency QR codes
+│       ├── btc-qr.png
+│       ├── eth-qr.png
+│       └── usdt-qr.png
+│
+└── ASSETS_STRUCTURE.md    ← Documentation (optional, for reference)
+
+
+TOTAL FILES NEEDED:
+===================
+✓ 3 main files (HTML, CSS, JS)
+✓ 4 hero images
+✓ 6 gallery images  
+✓ 3 QR code images
+-------------------
+  16 files total
+
+
+SETUP INSTRUCTIONS:
+===================
+
+1. Create a folder named "luxparty-website" on your computer
+
+2. Copy these 3 files into that folder:
+   - index.html
+   - styles.css
+   - script.js
+
+3. Create the "assets" folder inside "luxparty-website"
+
+4. Inside "assets", create 3 subfolders:
+   - hero
+   - gallery
+   - payment
+
+5. Add your images to each subfolder:
+   
+   In assets/hero/:
+   - Add 4 images named: hero-1.jpg, hero-2.jpg, hero-3.jpg, hero-4.jpg
+   
+   In assets/gallery/:
+   - Add 6 images named: gallery-1.jpg through gallery-6.jpg
+   
+   In assets/payment/:
+   - Add 3 QR code images: btc-qr.png, eth-qr.png, usdt-qr.png
+
+6. Open index.html in your web browser to view the website
+
+
+IMPORTANT NOTES:
+================
+
+- File names must match exactly (case-sensitive on some systems)
+- Images should be optimized for web (compressed)
+- QR codes should be 200x200px PNG images
+- Hero images should be at least 1920x1080px
+- Gallery images should be at least 800x600px
+- The website works offline - no internet connection needed once set up
+
+
+CRYPTO WALLET ADDRESSES FOR QR CODES:
+======================================
+
+Generate QR codes for these addresses:
+
+Bitcoin (BTC):
+bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh
+
+Ethereum (ETH):
+0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb
+
+USDT (TRC-20):
+TRx9qWq3kPz8JKLnJ9kLmN8pQ2rSt4VwXy
+
+
+TESTING:
+========
+
+After setup, test these features:
+✓ Age verification popup
+✓ Hero slider auto-rotation
+✓ Navigation menu (desktop & mobile)
+✓ Pricing plan selection
+✓ Booking modal (all 5 steps)
+✓ Payment method selection with QR codes
+✓ File upload for payment screenshot
+✓ Booking submission and reference number
+✓ Check booking status feature
+✓ All modals open/close properly

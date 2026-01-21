@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxParty - Luxury Valentine's Day Celebration</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W474J97P');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W474J97P"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <!-- Age Verification Modal -->
+    <div id="ageVerificationModal" class="modal active">
+        <div class="modal-content">
+            <div style="text-align: center;">
+                <div class="glow-orb" style="width: 150px; height: 150px; background: rgba(255, 215, 0, 0.2); top: -50px; left: -50px;"></div>
+                <div class="glow-orb" style="width: 150px; height: 150px; background: rgba(255, 165, 0, 0.2); bottom: -50px; right: -50px;"></div>
+                
+                <h2 class="logo" style="margin-bottom: 1rem;">LuxParty</h2>
+                <div style="width: 80px; height: 4px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 0 auto 2rem;"></div>
+                
+                <div style="display: inline-block; padding: 1.5rem; background: rgba(255, 215, 0, 0.1); border-radius: 50%; margin-bottom: 1.5rem;">
+                    <span style="font-size: 4rem;">⚠️</span>
+                </div>
+                
+                <h3 style="font-size: 1.75rem; font-weight: bold; margin-bottom: 1.5rem;">Age Verification Required</h3>
+                
+                <div class="warning-box">
+                    <p class="warning-title">⚠️ IMPORTANT NOTICE ⚠️</p>
+                    <p style="color: white; font-size: 0.875rem;">
+                        You must be at least <span style="color: var(--gold); font-weight: bold;">18 years of age</span> to enter this website and participate in our events.
+                    </p>
+                </div>
+                
+                <div class="info-box">
+                    <p style="color: rgba(255, 255, 255, 0.8); font-size: 0.875rem;">
+                        This website contains adult content and is intended for mature audiences only. By entering, you confirm that you are of legal age in your jurisdiction.
+                    </p>
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem;">
+                    <button onclick="verifyAge(true)" class="btn-primary" style="width: 100%; padding: 1rem; font-size: 1.125rem;">
+                        Yes, I am 18 or Older
+                    </button>
+                    <button onclick="verifyAge(false)" class="btn-back" style="width: 100%; padding: 1rem;">
+                        No, I am Under 18
+                    </button>
+                </div>
+                
+                <p style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.5); margin-top: 1.5rem;">
+                    By clicking "Yes", you certify that you are at least 18 years old and agree to our Terms of Service and Privacy Policy.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">LuxParty</div>
+            
+            <nav id="desktopNav">
+                <button onclick="scrollToSection('home')">Home</button>
+                <button onclick="scrollToSection('highlights')">About</button>
+                <button onclick="scrollToSection('pricing')">Tickets</button>
+                <button onclick="scrollToSection('gallery')">Gallery</button>
+                <button onclick="openModal('checkBookingModal')">Check Booking</button>
+            </nav>
+
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <a href="https://wa.me/15551234567" target="_blank" rel="noopener noreferrer" class="btn-whatsapp" id="whatsappBtn" style="display: none;">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    WhatsApp
+                </a>
+                <button class="btn-primary" onclick="openModal('bookingModal')" style="display: none;" id="bookNowBtn">Book Now</button>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            </div>
+        </div>
+        
+        <nav id="mobileNav" class="mobile-nav">
+            <button onclick="scrollToSection('home'); toggleMobileMenu();">Home</button>
+            <button onclick="scrollToSection('highlights'); toggleMobileMenu();">About</button>
+            <button onclick="scrollToSection('pricing'); toggleMobileMenu();">Tickets</button>
+            <button onclick="scrollToSection('gallery'); toggleMobileMenu();">Gallery</button>
+            <button onclick="openModal('checkBookingModal'); toggleMobileMenu();">Check Booking</button>
+            <button class="btn-primary" onclick="openModal('bookingModal'); toggleMobileMenu();">Book Now</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active">
+                <img src="assets/hero/hero-1.jpg" alt="Luxury Party">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="assets/hero/hero-2.jpg" alt="Night Event">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="assets/hero/hero-3.jpg" alt="Pool Party">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="assets/hero/hero-4.jpg" alt="Celebration">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="assets/hero/hero-5.jpg" alt="VIP Experience">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="assets/hero/hero-6.jpg" alt="Luxury Venue">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="assets/hero/hero-7.jpg" alt="Night Entertainment">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="assets/hero/hero-8.jpg" alt="Premium Celebration">
+                <div class="hero-overlay"></div>
+            </div>
+        </div>
+
+        <button class="slider-nav prev" onclick="changeSlide(-1)">‹</button>
+        <button class="slider-nav next" onclick="changeSlide(1)">›</button>
+
+        <div class="slider-indicators" id="indicators"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">FEBRUARY 14, 2026 • VALENTINE'S DAY SPECIAL</div>
+            <h1 class="hero-title" id="heroTitle">Luxury Nude Party Experience</h1>
+            <p class="hero-subtitle" id="heroSubtitle">The Ultimate Valentine's Celebration</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="openModal('bookingModal')" style="padding: 1rem 2.5rem; font-size: 1.125rem;">
+                    Book Ticket Now
+                </button>
+                <button class="btn-secondary" onclick="openModal('eventsModal')">View Events</button>
+            </div>
+            <div style="margin-top: 4rem; color: rgba(255, 255, 255, 0.8); font-size: 0.875rem;">
+                <p style="margin-bottom: 0.5rem;">🔞 Must be 18+ to attend</p>
+                <p>Limited slots available • Book now to secure your spot</p>
+            </div>
+        </div>
+
+        <div class="glow-orb" style="width: 250px; height: 250px; background: rgba(255, 215, 0, 0.2); top: 100px; left: 50px;"></div>
+        <div class="glow-orb" style="width: 350px; height: 350px; background: rgba(255, 165, 0, 0.1); bottom: 100px; right: 50px;"></div>
+    </section>
+
+    <!-- Event Highlights -->
+    <section id="highlights" style="background: var(--gray-900);">
+        <div class="container">
+            <h2 class="section-title">Why Choose LuxParty?</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">🎭</div>
+                    <h3 class="highlight-title">Exclusive Experience</h3>
+                    <p style="color: rgba(255, 255, 255, 0.7);">A sophisticated adults-only celebration in luxurious venues</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">🍾</div>
+                    <h3 class="highlight-title">Premium Drinks</h3>
+                    <p style="color: rgba(255, 255, 255, 0.7);">Unlimited champagne and premium cocktails all night</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">🎵</div>
+                    <h3 class="highlight-title">Live DJ</h3>
+                    <p style="color: rgba(255, 255, 255, 0.7);">Top DJs spinning the hottest tracks till dawn</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">🏊</div>
+                    <h3 class="highlight-title">Pool & Spa</h3>
+                    <p style="color: rgba(255, 255, 255, 0.7);">Heated pools and luxury spa facilities</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">🔒</div>
+                    <h3 class="highlight-title">Private & Secure</h3>
+                    <p style="color: rgba(255, 255, 255, 0.7);">Strict privacy policies and professional security</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">✨</div>
+                    <h3 class="highlight-title">Luxury Amenities</h3>
+                    <p style="color: rgba(255, 255, 255, 0.7);">High-end facilities and exclusive perks</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing">
+        <div class="container">
+            <h2 class="section-title">Choose Your Experience</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 class="pricing-name">Basic Plan</h3>
+                    <div class="pricing-price">$149</div>
+                    <ul class="pricing-features">
+                        <li>Entry to Main Event</li>
+                        <li>Standard Drinks Package</li>
+                        <li>Access to Pool Area</li>
+                        <li>Party Favor Bag</li>
+                    </ul>
+                    <button class="btn-primary" onclick="selectPlan('Basic Plan', '$149')" style="width: 100%;">Select Plan</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">MOST POPULAR</div>
+                    <h3 class="pricing-name">Premium Fun Plan</h3>
+                    <div class="pricing-price">$299</div>
+                    <ul class="pricing-features">
+                        <li>Everything in Basic</li>
+                        <li>Premium Drinks Package</li>
+                        <li>VIP Lounge Access</li>
+                        <li>Private Cabana (2 hours)</li>
+                        <li>Champagne Bottle</li>
+                    </ul>
+                    <button class="btn-primary" onclick="selectPlan('Premium Fun Plan', '$299')" style="width: 100%;">Select Plan</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3 class="pricing-name">Ultra Enjoyment Plan</h3>
+                    <div class="pricing-price">$499</div>
+                    <ul class="pricing-features">
+                        <li>Everything in Premium</li>
+                        <li>Ultra VIP Experience</li>
+                        <li>Private Suite Access</li>
+                        <li>Personal Concierge</li>
+                        <li>Premium Champagne</li>
+                        <li>Spa Treatment</li>
+                    </ul>
+                    <button class="btn-primary" onclick="selectPlan('Ultra Enjoyment Plan', '$499')" style="width: 100%;">Select Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" style="background: var(--gray-900);">
+        <div class="container">
+            <h2 class="section-title">Event Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/gallery/gallery-1.jpg" alt="Gallery 1">
+                    <div class="gallery-overlay">
+                        <p style="font-weight: bold;">Luxury Venue</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/gallery-2.jpg" alt="Gallery 2">
+                    <div class="gallery-overlay">
+                        <p style="font-weight: bold;">Dance Floor</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/gallery-3.jpg" alt="Gallery 3">
+                    <div class="gallery-overlay">
+                        <p style="font-weight: bold;">Pool Party</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/gallery-4.jpg" alt="Gallery 4">
+                    <div class="gallery-overlay">
+                        <p style="font-weight: bold;">VIP Lounge</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/gallery-5.jpg" alt="Gallery 5">
+                    <div class="gallery-overlay">
+                        <p style="font-weight: bold;">Live Entertainment</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/gallery-6.jpg" alt="Gallery 6">
+                    <div class="gallery-overlay">
+                        <p style="font-weight: bold;">Premium Bar</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/gallery-7.jpg" alt="Gallery 7">
+                    <div class="gallery-overlay">
+                        <p style="font-weight: bold;">Champagne Service</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/gallery-8.jpg" alt="Gallery 8">
+                    <div class="gallery-overlay">
+                        <p style="font-weight: bold;">Night Atmosphere</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- About Us Section -->
+<section id="about" class="about-section">
+
+    <div class="container">
+        <div class="about-grid">
+            
+            <!-- LEFT CONTENT -->
+            <div class="about-content">
+                <div class="section-tagline">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                    </svg>
+                    <span>About LuxParty</span>
+                </div>
+
+                <h2 class="about-title">Where Luxury Events Become Legendary</h2>
+
+                <p class="about-text">
+                    For over <strong>5 years</strong>, LuxParty has been the premier destination for exclusive, luxury events.
+                    Our Valentine’s Day Nude Party Celebration represents the pinnacle of sophisticated adult entertainment.
+                </p>
+
+                <p class="about-text">
+                    We create unforgettable experiences in a <strong>safe, respectful, and luxurious environment</strong>.
+                    Each event is meticulously curated to ensure our guests enjoy the highest level of service, privacy,
+                    and world-class entertainment.
+                </p>
+
+                <p class="about-text">
+                    Join us for an evening of elegance, excitement, and exclusive entertainment that you’ll never forget.
+                </p>
+
+                <div class="about-features">
+                    <div class="about-feature">
+                        <span class="feature-icon">🛡</span>
+                        <span>Safe & Secure</span>
+                    </div>
+                    <div class="about-feature">
+                        <span class="feature-icon">👑</span>
+                        <span>Luxury Experience</span>
+                    </div>
+                    <div class="about-feature">
+                        <span class="feature-icon">🔒</span>
+                        <span>Privacy Guaranteed</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="about-image">
+                <img 
+                    src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1200&q=80"
+                    alt="Luxury Event Experience"
+                >
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Success Numbers -->
+    <section id="stats">
+        <div class="container">
+            <h2 class="section-title">Our Success Story</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Happy Guests</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Events Hosted</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">US Cities</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LuxParty</h3>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-top: 1rem;">
+                    The ultimate luxury adult celebration experience. Exclusive, private, and unforgettable.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#highlights">About Us</a></li>
+                    <li><a href="#pricing">Tickets</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li>Email: info@luxparty.com</li>
+                    <li>Phone: +1 (555) 123-4567</li>
+                    <li>WhatsApp: +1 (555) 987-6543</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul class="footer-links">
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="age-verification.html">18+ Only Policy</a></li>
+                    <li><a href="cancellation.html">Refund Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxParty. All rights reserved. | 18+ Adults Only Event</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content large">
+            <button class="modal-close" onclick="closeModal('bookingModal')">×</button>
+            <div class="modal-header">
+                <h2 class="modal-title">Book Your Ticket</h2>
+                <p style="color: rgba(255, 255, 255, 0.7);">Step <span id="currentStep">1</span> of 5</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 20%;"></div>
+                </div>
+            </div>
+
+            <!-- Step 1: Personal Info -->
+            <div id="step1" class="booking-step">
+                <div class="form-group">
+                    <label class="form-label">Full Name *</label>
+                    <input type="text" class="form-input" id="name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email Address *</label>
+                    <input type="email" class="form-input" id="email" placeholder="your@email.com">
+                </div>
+            </div>
+
+            <!-- Step 2: Location -->
+            <div id="step2" class="booking-step" style="display: none;">
+                <div class="form-group">
+                    <label class="form-label">Country *</label>
+                    <select class="form-select" id="country" onchange="updateStates()">
+                        <option value="">Select Country</option>
+                        <option value="USA">United States</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">State *</label>
+                    <select class="form-select" id="state" onchange="updateCities()">
+                        <option value="">Select State</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">City *</label>
+                    <select class="form-select" id="city">
+                        <option value="">Select City</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Step 3: Plan Selection -->
+            <div id="step3" class="booking-step" style="display: none;">
+                <div class="plan-option" onclick="selectBookingPlan('Basic Plan', '$149')">
+                    <div class="plan-header">
+                        <div>
+                            <div class="plan-name">Basic Plan</div>
+                            <div class="plan-price">$149</div>
+                        </div>
+                        <div class="radio-check"></div>
+                    </div>
+                </div>
+                <div class="plan-option" onclick="selectBookingPlan('Premium Fun Plan', '$299')">
+                    <div class="plan-header">
+                        <div>
+                            <div class="plan-name">Premium Fun Plan</div>
+                            <div class="plan-price">$299</div>
+                        </div>
+                        <div class="radio-check"></div>
+                    </div>
+                </div>
+                <div class="plan-option" onclick="selectBookingPlan('Ultra Enjoyment Plan', '$499')">
+                    <div class="plan-header">
+                        <div>
+                            <div class="plan-name">Ultra Enjoyment Plan</div>
+                            <div class="plan-price">$499</div>
+                        </div>
+                        <div class="radio-check"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4: Payment Method -->
+            <div id="step4" class="booking-step" style="display: none;">
+                <div class="info-box">
+                    <p style="color: var(--gold); font-weight: 600;">Cryptocurrency Payment Only</p>
+                </div>
+
+                <div class="payment-option" onclick="selectPayment('BTC')">
+                    <div class="plan-header">
+                        <div class="plan-name">Bitcoin (BTC)</div>
+                        <div class="radio-check"></div>
+                    </div>
+                    <div id="btcWallet" class="wallet-display" style="display: none;">
+                        <div class="qr-code">
+                            <img src="assets/payment/btc-qr.png" alt="BTC QR Code" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.875rem; margin-bottom: 0.5rem;">Wallet Address:</p>
+                        <div class="wallet-address-container">
+                            <input type="text" class="wallet-address" value="bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh" readonly>
+                            <button class="btn-copy" onclick="copyAddress('bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh')">📋</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="payment-option" onclick="selectPayment('ETH')">
+                    <div class="plan-header">
+                        <div class="plan-name">Ethereum (ETH)</div>
+                        <div class="radio-check"></div>
+                    </div>
+                    <div id="ethWallet" class="wallet-display" style="display: none;">
+                        <div class="qr-code">
+                            <img src="assets/payment/eth-qr.png" alt="ETH QR Code" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.875rem; margin-bottom: 0.5rem;">Wallet Address:</p>
+                        <div class="wallet-address-container">
+                            <input type="text" class="wallet-address" value="0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb" readonly>
+                            <button class="btn-copy" onclick="copyAddress('0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb')">📋</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="payment-option" onclick="selectPayment('USDT')">
+                    <div class="plan-header">
+                        <div class="plan-name">USDT (TRC-20)</div>
+                        <div class="radio-check"></div>
+                    </div>
+                    <div id="usdtWallet" class="wallet-display" style="display: none;">
+                        <div class="qr-code">
+                            <img src="assets/payment/usdt-qr.png" alt="USDT QR Code" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.875rem; margin-bottom: 0.5rem;">Wallet Address:</p>
+                        <div class="wallet-address-container">
+                            <input type="text" class="wallet-address" value="TRx9qWq3kPz8JKLnJ9kLmN8pQ2rSt4VwXy" readonly>
+                            <button class="btn-copy" onclick="copyAddress('TRx9qWq3kPz8JKLnJ9kLmN8pQ2rSt4VwXy')">📋</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 5: Upload Screenshot -->
+            <div id="step5" class="booking-step" style="display: none;">
+                <div class="info-box">
+                    <p style="color: white; margin-bottom: 0.5rem; font-weight: 600;">Upload Payment Screenshot</p>
+                    <p style="color: rgba(255, 255, 255, 0.6); font-size: 0.875rem;">Please upload proof of your payment</p>
+                </div>
+
+                <label for="fileInput" class="file-upload">
+                    <div class="upload-icon">📤</div>
+                    <p style="color: white; margin-bottom: 0.5rem;">Click to upload or drag and drop</p>
+                    <p style="color: rgba(255, 255, 255, 0.6); font-size: 0.875rem;">PNG, JPG up to 10MB</p>
+                    <input type="file" id="fileInput" accept="image/*" style="display: none;" onchange="handleFileUpload(event)">
+                </label>
+
+                <div id="fileName" style="display: none;"></div>
+            </div>
+
+            <div class="modal-nav">
+                <button class="btn-back" id="btnPrev" onclick="prevStep()" style="display: none;">← Previous</button>
+                <button class="btn-next" id="btnNext" onclick="nextStep()">Next →</button>
+                <button class="btn-next" id="btnSubmit" onclick="submitBooking()" style="display: none;">Submit Booking</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('successModal')">×</button>
+            <div style="text-align: center;">
+                <div class="success-icon">✓</div>
+                <h2 class="modal-title">Booking Submitted!</h2>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 2rem;">
+                    Thank you! We'll confirm your payment and send your ticket details to your email shortly.
+                </p>
+
+                <div class="reference-number">
+                    <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.875rem;">Your Reference Number:</p>
+                    <div class="reference-code" id="referenceCode"></div>
+                    <p style="color: rgba(255, 255, 255, 0.6); font-size: 0.875rem;">
+                        Save this reference number to check your booking status
+                    </p>
+                </div>
+
+                <div class="booking-details" id="bookingDetailsSummary"></div>
+
+                <button class="btn-primary" onclick="closeAllModals()" style="width: 100%; padding: 1rem;">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- View Events Modal -->
+    <div id="eventsModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('eventsModal')">×</button>
+            <h2 class="modal-title">Upcoming Events</h2>
+            
+            <div class="event-item">
+                <div class="event-date">February 14, 2026 - Valentine's Day Special</div>
+                <h3 style="color: white; margin: 0.5rem 0;">LuxParty Valentine's Celebration</h3>
+                <p class="event-location">Multiple locations across 15 US states</p>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-top: 1rem; font-size: 0.875rem;">
+                    Join us for the most exclusive Valentine's Day celebration. An unforgettable night of luxury, entertainment, and freedom.
+                </p>
+            </div>
+
+            <div class="event-item">
+                <div class="event-date">March 15, 2026</div>
+                <h3 style="color: white; margin: 0.5rem 0;">Spring Break Extravaganza</h3>
+                <p class="event-location">Miami, Florida & Los Angeles, California</p>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-top: 1rem; font-size: 0.875rem;">
+                    Coming soon - Details to be announced
+                </p>
+            </div>
+
+            <button class="btn-primary" onclick="closeModal('eventsModal'); openModal('bookingModal');" style="width: 100%; margin-top: 1.5rem;">
+                Book Tickets
+            </button>
+        </div>
+    </div>
+
+    <!-- Check Booking Modal -->
+    <div id="checkBookingModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('checkBookingModal')">×</button>
+            <h2 class="modal-title">Check Booking Status</h2>
+            <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 2rem;">Enter your reference number to check your booking status</p>
+            
+            <div class="form-group">
+                <label class="form-label">Reference Number *</label>
+                <div style="display: flex; gap: 0.75rem;">
+                    <input type="text" class="form-input" id="referenceInput" placeholder="CB VBHJGGHJGJ" style="flex: 1;">
+                    <button class="btn-search" onclick="checkBooking()">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="margin-right: 0.5rem;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                        Search
+                    </button>
+                </div>
+            </div>
+
+            <div id="bookingResult" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
